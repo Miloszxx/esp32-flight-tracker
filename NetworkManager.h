@@ -14,6 +14,7 @@ public:
 
     void begin();
     void update();
+    void requestSetup();
 
     bool isConnected() const;
 

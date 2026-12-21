@@ -318,3 +318,9 @@ void NetworkManager::showStorageError() {
     display.setTextColor(TFT_WHITE, TFT_BLACK);
     display.drawString("Press RST to retry", 160, 140);
 }
+
+void NetworkManager::requestSetup() {
+    if (!isConnected()) return;
+    WiFi.disconnect(false, false);
+    startPortal();
+}
